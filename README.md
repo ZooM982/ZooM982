@@ -6,18 +6,18 @@ Web developer based in Dakar, Senegal (UTC+0). I build web products end to end, 
 
 ### What I'm working on
 
-- **[Trust Lane](https://trust-lane.app)** at Ubuntu Business Builders, a London-based company: a treasury and compliance platform for African businesses.
+- **[Trust Lane](https://trust-lane.app)**, a product of Ubuntu Business Builders (London), where I work as a developer: a treasury and compliance platform for African businesses.
 - **[EliraPay](https://elirapay.tech)**, my own money transfer app across Africa, where I am the sole developer.
 
 ### Selected projects
 
-| Project | What it is | My role |
-|---|---|---|
-| [Harvests](https://harvests.site) | Food marketplace in Senegal connecting buyers with local producers | Built it from design to production |
-| [Trust Lane](https://trust-lane.app) | Treasury and compliance platform for African businesses | Development and maintenance |
-| [EliraPay](https://elirapay.tech) | Cross-border money transfer app | Sole developer, product and code |
-| [femmecredible.com](https://femmecredible.com) | Personal brand site with a lead capture funnel (Next.js, TypeScript) | Sole developer, design system to deployment |
-| [PayBridge Africa](https://github.com/ZooM982/PayBridge) | Cross-border payments app built during a hackathon | Front-end |
+| Project | What it is | Owner | My role |
+|---|---|---|---|
+| [Harvests](https://harvests.site) | Food marketplace in Senegal connecting buyers with local producers | Ubuntu Business Builders | Developer |
+| [Trust Lane](https://trust-lane.app) | Treasury and compliance platform for African businesses | Ubuntu Business Builders | Developer (freelance) |
+| [EliraPay](https://elirapay.tech) | Cross-border money transfer app | Personal project | Sole developer, product and code |
+| [femmecredible.com](https://femmecredible.com) | Personal brand site with a lead capture funnel (Next.js, TypeScript) | Client project | Sole developer, design system to deployment |
+| [PayBridge Africa](https://github.com/ZooM982/PayBridge) | Cross-border payments app built during a hackathon | Hackathon team | Front-end |
 
 ### Tech I use
 
